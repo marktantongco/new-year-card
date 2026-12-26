@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Good, and not enough — a New Year card</title>
+<meta name="description" content="A New Year card in two registers: rhymed and free verse. See through, seek truth, break through, and say yes." />
+<meta name="theme-color" content="#261c11" />
+<meta property="og:title" content="Good, and not enough" />
+<meta property="og:description" content="A New Year card for the move, the purpose, and the yes." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f4efe6; --paper-2:#ebe3d6; --ink:#1b1917; --ink-soft:#4a443c;
+    --gold:#a8802f; --gold-soft:#c9a55c; --rule:#d6cbb8; --shut:#0d0c0b;
+  }
+  *{box-sizing:border-box}
+  html{min-height:100%; background:#261c11}
+  body{min-height:100vh; margin:0; padding:0; position:relative; font-size:16px; line-height:normal; background:#261c11; font-family:'EB Garamond',Georgia,serif; overflow-x:hidden}
+  
+  
+  
+  
+  
+  /* ---------- card ---------- */
+    .sheet{position:relative; top:auto; left:auto; display:block; width:330px; height:548px; background:transparent !important; overflow:visible !important; border:1px solid rgba(255,248,228,.9); border-radius:3px; box-shadow:0 54px 96px -22px rgba(0,0,0,.98), 0 0 0 1px rgba(0,0,0,.35); overflow:hidden; z-index:2}
+  .card{position:absolute; top:0; left:0; width:330px; height:548px; border-radius:3px; overflow:hidden; background:transparent}
+
+  .face{position:absolute; top:0; left:0; width:330px; height:548px; transition:opacity .4s ease, visibility .4s; background:transparent; overflow:visible}
+
+  /* front — shut door */
+  .front .inner{text-align:center; padding:0 26px; width:100%; position:relative; z-index:2; margin-top:-34px}
+  .front .line{font-family:"Cormorant Garamond",serif; font-weight:400; font-size:38px; line-height:1.2; margin:18px 0 0; color:#33240f}
+  .front .line em{font-style:italic; color:#8a4a00}
+  
+
+  /* back — the poem */
+  
+  
+  
+  
+  
+  .paper p{
+    font-family:"EB Garamond",Garamond,serif; font-size:clamp(15px,2.5vw,17px);
+    line-height:1.66; margin:0 0 15px; color:#1d1811;
+  }
+  .paper p.stanza{margin-bottom:22px}
+  .paper p.brk{text-align:center; letter-spacing:.5em; color:var(--gold); font-size:13px; margin:26px 0}
+  .paper .script{display:block; font-style:italic; color:#241d15; border-left:2px solid rgba(168,128,47,.45); padding-left:12px; margin:2px 0}
+  .paper .cite{font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:#7d6c50; font-family:"EB Garamond",Garamond,serif; letter-spacing:.22em; display:block; margin-top:8px; font-style:normal}
+  
+  .paper .sig{font-family:"EB Garamond",Garamond,serif; font-style:italic; font-size:19px; color:#3a3026; margin-top:30px; border-top:1px solid rgba(168,128,47,.3); padding-top:18px}
+  .meta{color:#9a8768; font-size:9.5px; letter-spacing:.3em; text-transform:uppercase; text-align:center; margin:26px 0 4px; font-family:Inter,sans-serif}
+  @media (prefers-reduced-motion:reduce){ .face{transition-duration:.01s} }
+
+  /* --- final --- */
+  /* pressed pill - last word */
+  .seg button.btn[aria-pressed="true"],
+  .seg button.btn[aria-pressed="true"]:hover,
+  .seg button.btn[aria-pressed="true"]::before,
+  /* --- last word --- */
+
+
+
+
+
+
+
+  #regA b, #regB b{position:relative; z-index:9}
+  /* --- layout, final --- */
+  
+  
+  
+
+  
+  /* ================= layout: the single source of truth ================= */
+  
+  .wrap{position:relative; top:auto; left:auto; width:330px; margin:0 auto; padding:34px 0 60px; z-index:2; background:transparent}
+  .wrap::before{content:"" !important; position:fixed !important; inset:0 !important; background:#171009 !important; z-index:-1 !important}
+  
+  
+  .seg{display:block; width:330px; margin:0 0 18px; text-align:center}
+  .seg button{appearance:none; -webkit-appearance:none; display:inline-block; margin:0 3px; padding:6px 13px; font-family:Inter,sans-serif; font-size:9px; letter-spacing:.16em; text-transform:uppercase; border-radius:999px; cursor:pointer; background-color:transparent; color:#cbbfae; border:1px solid #4a4238}
+  .seg button:hover{color:#f0e6d4; border-color:#7a6e5d}
+  .seg button b{font-weight:inherit}
+  .seg button[aria-pressed="true"]{background:#e8b551 !important; border-color:#e8b551 !important; color:#140f05 !important; padding:7px 14px !important}
+  .seg button[aria-pressed="true"] b{color:#120d03 !important; -webkit-text-fill-color:#120d03 !important; font-weight:700}
+  p.hint{color:#a4906f; font-size:10px; letter-spacing:.28em; text-transform:uppercase; text-align:center; margin:22px 0 0; font-family:Inter,sans-serif}
+  
+  /* ============ ink: the last word ============ */
+  
+  
+  
+  /* ===== last word on the small marks ===== */
+  
+  
+  
+  /* ===== THE SMALL MARKS: LAST WORD ===== */
+  
+  
+  
+  /* ===== FINAL INK ===== */
+  
+  
+  
+  /* ===== FINAL INK ===== */
+  
+  
+  
+  /* ===== FINAL INK: cream on dark ===== */
+  
+  
+  
+  /* ===== THE SMALL CAPS: CREAM SLAB, DARK INK, LAST ===== */
+  
+  
+  
+  /* ===== SMALL CAPS: CREAM SLAB, DARK INK, LAST ===== */
+  
+  
+  
+  /* ===== SMALL CAPS: CREAM SLAB, DARK INK, LAST ===== */
+  
+  
+  
+  /* ===== SMALL CAPS: CREAM SLAB, DARK INK ===== */
+  
+  
+  
+  /* ===== SMALL CAPS: CREAM SLAB, DARK INK ===== */
+  
+  
+  
+  /* ===== FINAL: small caps and dot ===== */
+  
+  
+  
+  /* ===== FINAL INK ===== */
+  
+  
+  
+  /* ===== FINAL INK ===== */
+  
+  
+  
+  /* ===== FINAL INK ===== */
+  
+  
+  
+  /* ===== FINAL INK: cream slabs ===== */
+  
+  
+  
+  /* ===== FINAL INK: cream slabs ===== */
+  
+  
+  
+
+  /* ===== ONE RULE EACH ===== */
+  
+  
+  
+
+  /* ===== ONE RULE EACH, CREAM ON DARK ===== */
+  
+  
+  
+
+  /* ===== ONE RULE EACH: CREAM SLAB, DARK INK ===== */
+  
+  
+  
+
+  /* ===== ONE RULE EACH: CREAM SLAB, DARK INK ===== */
+  
+  
+  
+
+  /* ===== ONE RULE EACH: CREAM SLAB, DARK INK ===== */
+  
+  
+  
+
+  /* ===== CREAM SLABS, DARK INK ===== */
+  
+  
+  
+
+  /* ===== CREAM SLABS, DARK INK ===== */
+  
+  
+  
+
+  /* ===== CREAM SLABS, DARK INK ===== */
+  .front .kicker{display:inline-block !important; padding:5px 13px !important; background:#fefaf2 !important; color:#3a2a10 !important; border-radius:2px !important; font-size:9.5px !important; letter-spacing:.14em !important; text-transform:uppercase !important; font-family:Inter,sans-serif !important; font-weight:700 !important; text-shadow:none !important}
+  .front .foot{display:inline-block !important; position:absolute !important; bottom:24px !important; left:50% !important; transform:translateX(-50%) !important; padding:6px 13px !important; background:#fefaf2 !important; color:#3a2a10 !important; border-radius:2px !important; font-size:8.5px !important; letter-spacing:.42em !important; text-transform:uppercase !important; font-weight:700 !important; white-space:nowrap !important; text-shadow:none !important}
+  .front .seal{position:absolute !important; top:auto !important; bottom:96px !important; left:50% !important; transform:translateX(-50%) !important; width:11px !important; height:11px !important; border-radius:50% !important; background:#8a4400 !important; display:block !important; margin:0 !important; padding:0 !important; font-size:0 !important}
+
+  /* ===== SMALL CAPS: CREAM SLAB, DARK INK ===== */
+  .front .kicker{display:inline-block !important; padding:5px 13px !important; background:#fdf6e8 !important; color:#3a2a10 !important; border-radius:2px !important; font-size:9.5px !important; letter-spacing:.14em !important; text-transform:uppercase !important; font-family:Inter,sans-serif !important; font-weight:700 !important; text-shadow:none !important}
+  .front .foot{display:inline-block !important; position:absolute !important; bottom:24px !important; left:50% !important; transform:translateX(-50%) !important; padding:6px 13px !important; background:#fdf6e8 !important; color:#3a2a10 !important; border-radius:2px !important; font-size:8.5px !important; letter-spacing:.42em !important; text-transform:uppercase !important; font-weight:700 !important; white-space:nowrap !important; text-shadow:none !important}
+  .front .seal{width:12px !important; height:12px !important; min-width:12px !important; min-height:12px !important; max-width:12px !important; max-height:12px !important; border-radius:50% !important; background:#ffd88f !important; margin:30px auto 0 !important; display:block !important; padding:0 !important; font-size:0 !important}
+
+  /* ===== BACK FACE: authoritative, last ===== */
+
+  .paper .date{display:block !important; width:100% !important; text-align:center !important; border-bottom:1px solid rgba(168,128,47,.3) !important; padding:0 0 11px 0 !important; margin:0 0 2px 0 !important; font-family:"EB Garamond",Garamond,serif !important; font-size:10px !important; letter-spacing:.18em !important; text-transform:uppercase !important; color:#8a7859 !important; white-space:nowrap !important}
+  .paper .date span{display:block !important; white-space:nowrap !important; letter-spacing:.18em !important; flex:0 0 auto !important}
+  .paper .date span.mid{flex:1 1 auto !important; text-align:center !important; letter-spacing:0 !important; color:#a8802f !important; font-size:10px !important}
+  .paper .date span.r{text-align:right !important}
+  .paper h1{font-family:"Cormorant Garamond",serif !important; font-weight:500 !important; font-size:22px !important; line-height:1.22 !important; margin:18px 0 12px !important; color:#241f19 !important; letter-spacing:.005em !important; max-width:15ch !important; white-space:normal !important}
+
+  .ground{position:fixed !important; top:0 !important; left:0 !important; width:100vw !important; height:100vh !important; background:radial-gradient(120% 90% at 50% 10%, #241a12 0%, #150f0a 55%, #0b0806 100%) !important; z-index:-1 !important; display:block !important}
+  .wrap{z-index:2 !important}
+  .front, .back{height:548px !important}
+  
+
+  .sheet{height:548px !important; min-height:548px !important; max-height:548px !important; flex:0 0 548px !important}
+  .card, .front, .back{height:548px !important}
+  
+  body{background:#261c11 !important}
+  html{background:#261c11 !important}
+
+  
+  /* ===== BACK FACE: one authoritative block, inside the stylesheet ===== */
+  .sheet{height:548px !important; min-height:548px !important; max-height:548px !important}
+  .card, .face, .front, .back{height:548px !important}
+
+  .back .paper{position:absolute !important; top:0 !important; left:0 !important; right:0 !important; bottom:0 !important; z-index:2 !important; display:flex !important; flex-direction:column !important; padding:26px 26px 0 !important; background:transparent !important; color:#241a0c !important; overflow:hidden !important}
+  .back .paper .date{flex:0 0 auto !important; margin:0 0 16px !important}
+  .back .paper h1{flex:0 0 auto !important; margin:0 0 10px !important; font-family:"Cormorant Garamond",Georgia,serif !important; font-weight:500 !important; font-size:21px !important; line-height:1.16 !important; letter-spacing:.01em !important; color:#241a0c !important}
+  .back .paper .rule{flex:0 0 auto !important; width:26px !important; height:1px !important; background:#a8802f !important; margin:0 0 14px !important}
+  .back .paper #body{flex:1 1 auto !important; min-height:0 !important; overflow:hidden !important; font-family:"EB Garamond",Georgia,serif !important; font-size:12.4px !important; line-height:1.66 !important; color:#33240f !important}
+  .back .paper #body p.stanza{margin:0 0 9px !important}
+  .back .paper #body em{font-style:italic !important; color:#4a3517 !important}
+  .back .paper .meta{flex:0 0 auto !important; margin:6px 0 0 !important; font-family:Inter,sans-serif !important; font-size:8px !important; letter-spacing:.2em !important; text-transform:uppercase !important; color:#8a7859 !important}
+
+  
+  html, body{background:#261c11 !important}
+  .front{position:absolute; top:0; left:0; width:330px; height:548px; z-index:3; opacity:1; visibility:visible; display:flex; align-items:center; justify-content:center; background:linear-gradient(160deg,#c0aa86 0%,#b29c77 55%,#a6906b 100%); color:#2a1e0c; cursor:pointer}
+  .back{position:absolute; top:0; left:0; width:330px; height:548px; z-index:1; opacity:0; visibility:hidden; display:none; background:linear-gradient(#f8f4ec 0%, #eee6d8 100%); color:#241a0c}
+  .card.open .back{opacity:1 !important; visibility:visible !important; pointer-events:auto !important; z-index:3 !important; display:block !important}
+  .front, .back{transition:opacity .34s ease, visibility .34s ease}
+  .face.front, .face.back{position:absolute !important; top:0 !important; left:0 !important; width:330px !important; height:548px !important; min-height:548px !important; max-height:548px !important; overflow:visible !important}
+  .face.front{background:#b9a481 !important; display:flex !important; align-items:center !important; justify-content:center !important; z-index:3 !important; opacity:1; visibility:visible}
+  .face.back{background:linear-gradient(#f8f4ec 0%,#eee6d8 100%) !important; z-index:1 !important; opacity:0; visibility:hidden; display:block !important}
+  .card.open .face.back{display:block !important; opacity:1 !important; visibility:visible !important; z-index:5 !important}
+  .card.open .face.back .paper, .card.open .face.back .paper *{visibility:visible !important; opacity:1 !important}
+  /* ===== FINAL: the back's paper is the only scrolling column ===== */
+  .face.back{background:linear-gradient(#f8f4ec 0%,#eee6d8 100%) !important; color:#241a0c !important; z-index:0 !important; opacity:0; visibility:hidden; display:block !important}
+  
+  .back .paper{position:absolute !important; top:0 !important; left:0 !important; right:0 !important; bottom:0 !important; height:auto !important; width:auto !important; padding:26px 26px 0 !important; display:flex !important; flex-direction:column !important; overflow:hidden !important; background:linear-gradient(#f8f4ec 0%,#eee6d8 100%) !important}
+  .back .paper .date{flex:0 0 auto !important; margin:0 0 15px !important}
+  .back .paper h1{flex:0 0 auto !important; margin:0 0 10px !important; font-family:"Cormorant Garamond",Georgia,serif !important; font-weight:500 !important; font-size:20px !important; line-height:1.18 !important; color:#241a0c !important}
+  .back .paper .rule{flex:0 0 auto !important; width:24px !important; height:1px !important; background:#a8802f !important; margin:0 0 13px !important}
+  .back .paper #body{flex:1 1 auto !important; min-height:0 !important; overflow:hidden !important; font-family:"EB Garamond",Georgia,serif !important; font-size:12.2px !important; line-height:1.64 !important; color:#33240f !important}
+  .back .paper #body p{margin:0 0 8px !important; font-size:12.2px !important; line-height:1.64 !important; color:#33240f !important}
+  .back .paper #body em{font-style:italic !important; color:#4a3517 !important}
+  .back .paper .meta{flex:0 0 auto !important; margin:0 0 6px !important; font-size:8px !important; letter-spacing:.2em !important; color:#3b2a0f !important; text-align:left !important; position:relative !important; z-index:45 !important}
+  /* ===== faces: one authoritative geometry, last in the sheet ===== */
+  .card .face{position:absolute !important; top:0 !important; left:0 !important; width:330px !important; height:548px !important; border-radius:3px !important}
+  .card .face.front{display:flex !important; align-items:center !important; justify-content:center !important; background:#b9a481 !important; z-index:2 !important; opacity:1; inset:0 !important}
+  .card .face.back{display:none !important; background:linear-gradient(#f8f4ec 0%,#eee6d8 100%) !important; z-index:1 !important; opacity:1}
+  .card.open .face.back{display:block !important; opacity:1 !important; z-index:2 !important}
+  .card.open .face.back .paper, .card.open .face.back .paper *{visibility:visible !important; opacity:1 !important}
+
+  .back .paper .date, .back .paper h1, .back .paper .rule, .back .paper #body, .back .paper #body p, .back .paper .meta{opacity:1 !important; visibility:visible !important; display:revert !important}
+  .back .paper #body p{display:block !important}
+  .back .paper h1, .back .paper .date, .back .paper .meta{display:block !important}
+  .back .paper .rule{display:block !important; background:#a8802f !important; height:1px !important; width:24px !important}
+  .card.open .face.front{display:none !important}
+  .card.open .face.front *{display:none !important}
+  .card.open .face.back{display:block !important}
+  .card.open .face.back .paper, .card.open .face.back .paper *{display:revert !important; visibility:visible !important; opacity:1 !important}
+  .card.open .face.back .paper{display:flex !important}
+  .card.open .face.back .paper #body p, .card.open .face.back .paper h1, .card.open .face.back .paper .date, .card.open .face.back .paper .rule, .card.open .face.back .paper .meta{display:block !important}
+  .fade{display:none !important; position:absolute !important; left:0 !important; right:0 !important; bottom:0 !important; height:26px !important; z-index:40 !important; pointer-events:none !important; background:linear-gradient(to bottom, rgba(238,230,216,0) 0%, rgba(238,230,216,.85) 100%) !important}
+  .card.open .fade{display:block !important}
+</style>
+</head>
+<body><div class="ground"></div>
+  <div class="wrap">
+    <div class="seg" role="group" aria-label="Card options">
+      <button id="regA" aria-pressed="true" style="background:#e8b551 !important;border:1px solid #e8b551 !important;color:#140e04 !important;padding:7px 14px !important"><b style="color:#140e04 !important;-webkit-text-fill-color:#140e04 !important;font-weight:700;display:inline-block">Rhymed card</b></button>
+      <button id="regB" aria-pressed="false"><b style="color:#cbbfae;font-weight:400;display:inline-block">Free verse card</b></button>
+    </div>
+    <div class="sheet" style="box-sizing:border-box !important;height:548px !important;min-height:548px !important;max-height:548px !important">
+    <article class="card" id="card" style="box-sizing:border-box !important;height:548px !important;min-height:548px !important;max-height:548px !important">
+
+      <div class="face front" id="front" role="button" tabindex="0" aria-label="Turn the card over" style="position:absolute !important;top:0 !important;left:0 !important;right:0 !important;bottom:auto !important;width:330px !important;height:548px !important;min-height:548px !important;max-height:548px !important;background:linear-gradient(160deg,#c2ac88 0%,#b49e79 55%,#a8926d 100%) !important;box-shadow:inset 0 0 0 1px rgba(255,248,228,.55) !important">
+        <div class="inner">
+          <div class="kicker" style="display:inline-block !important;padding:5px 12px !important;background-color:#f9edd6 !important;color:#3b2a0f !important;border-radius:2px !important;font-family:Inter,sans-serif !important;font-size:9.5px !important;letter-spacing:.14em !important;font-weight:700 !important;text-transform:uppercase !important;text-shadow:none !important">JANUARY 2ND</div>
+          <div class="line"><span style="color:#3a2a10">Good,<br>and</span> <em>not enough.</em></div>
+          <div class="seal" style="width:12px !important;height:12px !important;min-width:12px !important;min-height:12px !important;max-width:12px !important;max-height:12px !important;border-radius:50% !important;background-color:#8a4400 !important;margin:36px auto 0 !important;display:block !important;padding:0 !important"></div>
+        </div>
+        <div class="foot" style="display:inline-block !important;position:absolute !important;bottom:24px !important;left:50% !important;transform:translateX(-50%) !important;padding:6px 12px !important;background-color:#f9edd6 !important;color:#3b2a0f !important;border-radius:2px !important;font-family:Inter,sans-serif !important;font-size:8.5px !important;letter-spacing:.42em !important;font-weight:700 !important;text-transform:uppercase !important;white-space:nowrap !important;text-shadow:none !important">Beginnings</div>
+      </div>
+
+      <div class="face back" id="back" style="position:absolute !important;top:0 !important;left:0 !important;right:0 !important;bottom:auto !important;width:330px !important;height:548px !important;min-height:548px !important;max-height:548px !important;background:linear-gradient(#f8f4ec 0%,#eee6d8 100%) !important">
+        <div class="paper" id="paper" style="position:absolute !important;top:0px !important;left:0px !important;width:330px !important;height:548px !important;display:flex !important;flex-direction:column !important;padding:26px 26px 0 !important;background:transparent !important;overflow:hidden !important">
+          <div class="date" style="display:block;text-align:center;width:100%;font-size:10px;letter-spacing:0;text-transform:uppercase;color:#8a7859;border-bottom:1px solid rgba(168,128,47,.3);padding:0 0 11px 0;margin:0 0 2px 0;white-space:nowrap"><span style="letter-spacing:.15em">2 January</span><span style="color:#a8802f;font-size:9px;letter-spacing:0;padding:0 13px;display:inline-block;vertical-align:1px">/</span><span style="letter-spacing:.15em">For the move</span></div>
+          <h1 id="title">The Move, The Purpose, The Yes</h1>
+          <div class="rule"></div>
+          <div id="body"></div>
+        </div>
+      </div>
+      <div class="fade" id="fade" style="display:none;position:absolute;left:0;right:0;bottom:0;height:56px;background:linear-gradient(to bottom,rgba(238,230,216,0) 0%,rgba(238,230,216,.85) 70%,#eee6d8 100%);pointer-events:none;z-index:40"></div>
+    </article>
+    </div>
+    <p class="hint"><span>Tap to turn. Scroll to read.</span></p>
+
+
+<script>
+const rhymed = `
+<p class="stanza">The year was good — but hear it right:<br>
+good like a hand held out at night,<br>
+good like a lamp left on, and yet<br>
+the kind of good you don't forget<br>
+is good that makes you want to go.<br>
+This one just kept you. Now you know.</p>
+
+<p class="stanza">It kept the roof, the rent, the pulse,<br>
+the getting up, the small repulse<br>
+of doing it again, and then<br>
+again — and good, and not enough. Amen.</p>
+
+<p class="stanza">So first, see through it. Warm and small<br>
+is still a room, and still a wall.<br>
+The plate is stamped, the door is known —<br>
+and all of it is not your own.</p>
+
+<p class="stanza">Then seek the truth. Not soft, not dressed,<br>
+not <em>it's fine</em> — the plain confessed:<br>
+what you want, and what you fear,<br>
+and which of them has brought you here.</p>
+
+<p class="stanza">Truth is a witness, not a mood.<br>
+So here's the letter, plain and rude<br>
+to every habit that wore my shape —<br>
+the snooze, the scroll, the slow escape:</p>
+
+<p class="stanza"><em>I thank you. Truly. All the same,<br>
+I'm giving notice. Sign my name.</em></p>
+
+<p class="stanza">And here's the Friday, quiet, bright<br>
+with nothing: desk cleared out at noon,<br>
+the badge left flat, the left-on light,<br>
+and me gone ordinary as June.</p>
+
+<p class="stanza">And here's my sister, pastor, tea<br>
+going cold across from me.<br>
+She does not soften, does not wait —<br>
+she names the fear, she names it straight:</p>
+
+<p class="stanza"><em>You're scared the door leads into air,<br>
+and scared the falling's yours to bear.</em><br>
+Then she opens the book and reads it clear —<br>
+<span class="script">be strong and courageous; do not fear,<br>
+for the Lord your God is with you, here</span> —<br>
+and sets the cup down. Full stop. Dear.</p>
+
+<p class="stanza">Then break through. Hear this, and hold:<br>
+the break goes through you, not around.<br>
+It cracks the shape that kept you cold,<br>
+it costs, it does not hand you gold.<br>
+You come out changed — and changed is in,<br>
+and the broken edges let the light begin.</p>
+
+<p class="stanza">And here's the wall beneath it all,<br>
+the one that every beat must call:<br>
+the yes. Not someday. Not the cheap<br>
+mood of yes. The one you keep —<br>
+said out loud where a no is fair,<br>
+said plain, said first, said in the air,<br>
+and then the weight of it, carried far.</p>
+
+<p class="stanza">And that yes has three names. Say them slow.</p>
+
+<p class="stanza">The move — and Beginnings is where I go.<br>
+Not a metaphor. A street, a key,<br>
+a worn step where the door should be,<br>
+the name read twice, the boxes in,<br>
+the old street traded for a pew — and Him<br>
+already there before the first box lands.</p>
+
+<p class="stanza">And the purpose: not to watch from stands,<br>
+but the hands, the rota, the prayed-for names,<br>
+the wet Sunday and the dull, the same,<br>
+to carry chairs and carry prayer,<br>
+to be counted, and to count, right there.</p>
+
+<p class="stanza">And Jesus — first, not last, the ground<br>
+the whole yes stands on when it shakes.<br>
+He did not wait for me to be sound.<br>
+He said <em>follow</em> to men with wet nets —<br>
+and they came. And so the small yes makes.<br>
+He is not the prize at the end of the road.<br>
+He is the road. Beginnings is His word<br>
+before it was a sign, and I am only<br>
+catching up to it, slowly, gladly.</p>
+
+<p class="stanza script">Behold, I make all things new. And he said unto me, Write.<span class="cite">Revelation 21:5, KJV</span></p>
+
+<p class="stanza">Because yes is not a feeling. Yes<br>
+is a hand already on the door —<br>
+and His hand over mine, and the door moving.</p>
+
+<p class="stanza">And here's the far side, door shut fast:<br>
+no trumpets, just a Monday, cast<br>
+in ordinary light — a bare table,<br>
+a laptop open, blank and able,<br>
+the cursor going, and me there<br>
+typing the first word of the air.</p>
+
+<p class="stanza">Survival is a floor, not a ceiling.<br>
+The door does not want your gratitude.<br>
+It wants your shoe.</p>
+
+<p class="stanza">Go. Not away — through. That was the word.<br>
+See through. Seek truth. Break through. Then say yes.<br>
+The good year was the run-up. The door is the breakthrough —<br>
+and it opens the second you stop calling this job the best you could do,<br>
+and it stays open as long as you keep saying yes, and keep typing.</p>
+`;
+
+const free = `
+<p class="stanza">Good is a strange word for it.</p>
+
+<p class="stanza">Good like: nothing fell.<br>
+Good like: you held.<br>
+Good like: the year passed and you were still at the desk,<br>
+still answering, still standing at the edge of the thing<br>
+you have been circling for years.</p>
+
+<p class="stanza">The job kept its promise.<br>
+It paid, it held, it kept you exactly where you were.<br>
+That is not a small thing. Do not let anyone call it small.<br>
+But a desk is not a life.<br>
+The plate with your name was never the point. The door was.</p>
+
+<p class="stanza">See through it first.<br>
+The plate is a stamp, not a name. The warm room is warm<br>
+and the warm room is a holding cell with good lighting.<br>
+See through, and keep your eyes on what you see.</p>
+
+<p class="stanza">Then seek truth, which is not the same as being sad about it.<br>
+Truth is the plain account — what you want, what you fear,<br>
+and which one has had the wheel.</p>
+
+<p class="stanza">So the letter writes itself in three lines:<br>
+to the snooze, the scroll, the yes said too fast —<br>
+thank you, and notice given.</p>
+
+<p class="stanza">The Friday after is quiet on purpose.<br>
+No cake. The desk cleared at noon, the badge on the wood,<br>
+the lift down empty, the street loud with nothing.</p>
+
+<p class="stanza">Then the kitchen, and the sister,<br>
+and the tea she will not drink because she is talking.<br>
+She does not do silence. She does the other thing:</p>
+
+<p class="stanza"><em>you're not scared of the work. You're scared it won't work<br>
+and everyone will know you wanted it.</em><br>
+Then scripture, flat and unblinking, the way she holds it —<br><br>
+<span class="script">be strong and courageous. Do not be afraid.</span><br><br>
+Then the cup down, hard enough to mean it.</p>
+
+<p class="stanza">You will not have the whole answer. You will have a direction.<br>
+That is what she is checking for, and she will not move<br>
+the table until she has it.</p>
+
+<p class="stanza">Then break through — and the break is not a door either,<br>
+it's a wall that has your shape in it and wants you changed.<br>
+It breaks you through. Not around. Not clean.<br>
+You come out with the edges knocked off and the edges were load-bearing.</p>
+
+<p class="stanza">And then the wall behind the wall, the one that was under all of it:<br>
+the commitment to say yes.</p>
+
+<p class="stanza">Not the yes of a good mood. The yes with a witness.<br>
+The one you say where a no would be reasonable and no one would blame you,<br>
+the one you say before you feel ready, out loud, plainly,<br>
+then carry like a crate with no handle.</p>
+
+<p class="stanza">It has three names.</p>
+
+<p class="stanza">The move: and the destination is Beginnings Church — the name says it.<br>
+The step worn thin at the door, the noticeboard, the boxes set down in a hall<br>
+that smells of dust and tea and other people's coats.<br>
+Not a metaphor. An address. A postcode. A key.<br>
+And Him already there, before the first box.</p>
+
+<p class="stanza">The purpose: to commit fully.<br>
+Not the crowd at the back but the hands at the front —<br>
+the rota, the chairs, the names carried in prayer,<br>
+the wet Sunday and the dull Sunday both.<br>
+To be counted here, and to count for something here.</p>
+
+<p class="stanza">And Jesus: first, not last, the one under the whole yes.<br>
+He called men with wet nets and they came —<br>
+He is not the prize for arriving. He is the ground I leave on.<br>
+Beginnings is His word before it was ever a sign on a wall —</p>
+
+<p class="stanza script">Behold, I make all things new. And he said unto me, Write.<span class="cite">Revelation 21:5, KJV</span></p>
+
+<p class="stanza">— and I am only catching up.<br>
+He did not wait for tidy. He will not wait for mine either.<br>
+The yes is small and frightened and it is enough,<br>
+because it is not leaning on me — it is leaning on Him.</p>
+
+<p class="stanza">Because yes is not a feeling.<br>
+Yes is the hand on the door, and His hand is over mine, and the door is already moving.</p>
+
+<p class="stanza">Then the far side:<br>
+no trumpets. A Monday with no name on the plate,<br>
+the flat cold of being new at something,<br>
+and the laptop open on a bare table, lid cocked like a jaw,<br>
+and you sitting in front of it, hands over the keys<br>
+before you have anything worth typing.</p>
+
+<p class="stanza">Her voice at seven: <em>keep going. Not because it's easy.<br>
+Because you're in it now. The cursor doesn't move itself.</em></p>
+
+<p class="stanza">Surviving is the part before the comma.<br>
+The good year was scaffolding. The step out is what it was for.<br>
+And the step after that is the whole point —<br>
+the going is the proof, and the proof is a word at a time.</p>
+
+<p class="stanza">So January 2nd, no bell, no countdown —<br>
+just the plain dare of it:<br>
+see through. Seek truth. Break through. Say yes.<br>
+the floor is under you. The frame is behind you.<br>
+One foot. Then the rest. Then the laptop. Then the rest again.</p>
+`;
+
+const card = document.getElementById('card');
+const body = document.getElementById('body');
+const title = document.getElementById('title');
+const meta = document.getElementById('meta');
+const front = document.getElementById('front');
+const btnA = document.getElementById('regA');
+const btnB = document.getElementById('regB');
+const btnFlip = document.getElementById('flip');
+let open = false;
+
+function setRegister(which){
+  const isA = which === 'A';
+  body.innerHTML = isA ? rhymed : free;
+  title.textContent = isA ? 'The Move, The Purpose, The Yes' : 'The Step Out';
+  btnA.setAttribute('aria-pressed', String(isA));
+  btnB.setAttribute('aria-pressed', String(!isA));
+  meta.textContent = (isA ? 'Rhymed' : 'Free verse') + ' register · ' +
+    body.querySelectorAll('p.stanza').length + ' stanzas';
+}
+
+function toggle(){
+  open = !open;
+  card.classList.toggle('open', open);
+  document.querySelector('.sheet').classList.toggle('on', open);
+  if (btnFlip) btnFlip.setAttribute('aria-pressed', String(open));
+  if (btnFlip) btnFlip.textContent = open ? 'Close card' : 'Turn card';
+  if (open) document.getElementById('back').focus({preventScroll:true});
+}
+
+const back = document.getElementById('back');
+front.addEventListener('click', toggle);
+back.addEventListener('click', toggle);
+back.addEventListener('keydown', e => {
+  if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); }
+});
+front.addEventListener('keydown', e => {
+  if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); }
+});
+if (btnFlip) btnFlip.addEventListener('click', toggle);
+btnA.addEventListener('click', () => setRegister('A'));
+btnB.addEventListener('click', () => setRegister('B'));
+// apply the resting state FIRST so the class exists before anything reads layout
+card.classList.toggle('open', open);
+document.querySelector('.sheet').classList.toggle('on', open);
+if (btnFlip) btnFlip.setAttribute('aria-pressed', String(open));
+if (btnFlip) btnFlip.textContent = open ? 'Close card' : 'Turn card';
+setRegister('A');
+</script>
+</body>
+</html>
