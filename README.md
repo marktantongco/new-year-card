@@ -6,8 +6,8 @@
 
 **A New Year card in two registers, built for one person and one morning.**
 
-[![Live — GitHub Pages](https://img.shields.io/badge/Live-GitHub%20Pages-a8802f?style=for-the-badge&logo=githubpages&logoColor=white)](https://marky.github.io/new-year-card/)
-[![Deploy — Vercel](https://img.shields.io/badge/Deploy-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://new-year-card.vercel.app)
+[![Live — GitHub Pages](https://img.shields.io/badge/Live-GitHub%20Pages-a8802f?style=for-the-badge&logo=githubpages&logoColor=white)](https://marktantongco.github.io/new-year-card/)
+[![Deploy — Vercel](https://img.shields.io/badge/Deploy-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://new-year-card-one.vercel.app)
 [![No build step](https://img.shields.io/badge/build-none-2f6f4f?style=for-the-badge&logo=html5&logoColor=white)](#)
 [![License: MIT](https://img.shields.io/badge/License-MIT-c8a86a?style=for-the-badge)](#license)
 
